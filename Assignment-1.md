@@ -12,10 +12,10 @@ Time estimated:72 h; taken  h; date started: 2022-02-07; date completed: 2022-
 
 1. Select an Expression Data Set:
 
-> * run similar code as lecture 3 demo to query dataset from GEO about GATA3:
+> * run similar code as lecture 3 demo to query dataset from GEO about GATA3: [	Function and hormonal regulation of GATA3 in human first trimester placentation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85995)
 `query code`
 
-> * read the published paper [GATA3 Truncating Mutations Promote Cistromic Re-Programming In Vitro, but Not Mammary Tumor Formation in Mice](https://pubmed.ncbi.nlm.nih.gov/31218575/)
+> * read the published paper 
 
 2. Clean the data and map to HUGO symbols
 
