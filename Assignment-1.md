@@ -83,6 +83,12 @@ Time estimated:72 h; taken  h; date started: 2022-02-07; date completed: 2022-
 
 ***
 
+### Results:
+
+* [Assignment 1 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/da458a2aec293e97dcfd53b4e01786f11bfbbd83/A1.Rmd)
+
+* [Assignment 1 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/dc3fa7ccc5d473593326b318f7e69613652e65c6/A1.html)
+
 ## Conclusion and outlook
 
 * The cleaning process is critical to reject outliers and duplicates of datasets. For the datasets with more than one gene identifier (like my selected dataset), multi-pathway verification might contribute to the mapping, avoiding over-filtered or deleting thus damaging the dataset. Normalization allows avoiding the scale variation among expression values. Fortunately, my final coverage dataset displayed a relatively standard normal distribution overall. No obvious variations were needed to fix.
