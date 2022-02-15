@@ -80,14 +80,15 @@ Time estimated:72 h; taken  h; date started: 2022-02-07; date completed: 2022-
 * Post-normalization:
 
     * Density plot: no significant change. The plot remains normal distribution. Some variations have been improved.
+    * MDS plot: the distance between similar expression samples was reduced after the normalization.
 
 ***
 
 ### Results:
 
-* [Assignment 1 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/da458a2aec293e97dcfd53b4e01786f11bfbbd83/A1.Rmd)
+* [Assignment 1 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/5cc740ded7cfd3b837f261551ddc337a4b8a1c2a/A1.Rmd)
 
-* [Assignment 1 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/dc3fa7ccc5d473593326b318f7e69613652e65c6/A1.html)
+* [Assignment 1 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/5cc740ded7cfd3b837f261551ddc337a4b8a1c2a/A1.html)
 
 ## Conclusion and outlook
 
@@ -102,5 +103,7 @@ Isserlin, R. (2021). Lecture 3: Different Platforms for measuring Expression Dat
 Isserlin, R. (2021). Lecture 3: Finding Expression Data. BCB420 - Computational System Biology. Retrieved February 07, 2022
 
 Isserlin, R. (2021). Lecture 4: Exploring the data and basics of Normalization. BCB420 - Computational System Biology. Retrieved February 12, 2022.
+
+Isserlin, R. (2021). Lecture 5: Data exploration and Identifier mapping. BCB420 - Computational System Biology. Retrieved February 14, 2022.
 
 Lee, B., Kroener, L. L., Xu, N., Wang, E. T., Banks, A., Williams, J., Goodarzi, M. O., Chen, Y.-der I., Tang, J., Wang, Y., Gangalapudi, V., &amp; Pisarska, M. D. (2016). Function and hormonal regulation of GATA3 in human first trimester placentation. Biology of reproduction. Retrieved February 07, 2022, from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5178150/ 
