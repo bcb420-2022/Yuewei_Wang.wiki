@@ -86,9 +86,9 @@ Time estimated:72 h; taken  h; date started: 2022-02-07; date completed: 2022-
 
 ### Results:
 
-* [Assignment 1 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/5cc740ded7cfd3b837f261551ddc337a4b8a1c2a/A1.Rmd)
+* [Assignment 1 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A1.Rmd)
 
-* [Assignment 1 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/5cc740ded7cfd3b837f261551ddc337a4b8a1c2a/A1.html)
+* [Assignment 1 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A1.html)
 
 ## Conclusion and outlook
 
