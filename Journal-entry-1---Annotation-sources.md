@@ -10,7 +10,7 @@ Time estimated: 2h; taken  h; date started: 2022-02-23; date completed: 2022-
 ## Progress
 
 **1. What sort of data is it? What sort of information does it offer us?**
- * [KEGG](https://www.genome.jp/kegg/)(Kyoto Encyclopedia of Genes and Genomes) is a comprehensive database resource consisting of systems (reaction and relation networks), genomic (molecular building blocks of genes and proteins), chemical (chemical substances), and health (disease and drug) information categories (Kanehisa et al., 2022). The KEGG database integrates these four categories within 16 databases which contain various data objects represented by computers in biological systems.
+ * [DAVID](https://david.ncifcrf.gov/)(The Database for Annotation, Visualization and Integrated Discovery), powered by DAVID Knowledgebase,  provides functional annotation tools for large lists of gene studies.
 
 **2. When and where was it published? Was it published?**
 
