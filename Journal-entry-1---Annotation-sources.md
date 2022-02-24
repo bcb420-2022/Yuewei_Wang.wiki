@@ -1,4 +1,4 @@
-# Gene Ontology (GO) - 
+# The Database for Annotation, Visualization and Integrated Discovery (DAVID)
 
 ## Objective
 To find an annotation data set for human genes and finish homework assignment 1.
