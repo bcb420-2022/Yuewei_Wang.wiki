@@ -4,7 +4,7 @@
 To find an annotation data set for human genes and finish homework assignment 1.
 
 <div class="time-estimate">
-Time estimated: 2h; taken  h; date started: 2022-02-23; date completed: 2022-
+Time estimated: 2h; taken  2h; date started: 2022-02-23; date completed: 2022-02-23
 </div>
 
 ## Progress
@@ -29,10 +29,15 @@ Time estimated: 2h; taken  h; date started: 2022-02-23; date completed: 2022-
   
 * Gene Name Batch Viewer: will provide a gene report view containing gene names, taxonomies, more specific annotation for a given gene and methods for viewing related genes. A link is provided for downloading the generated tab-delimited file as a DAVID output.
 
+* DAVID Gene Report: will provide a gene report containing the original uploaded gene list identifier, the DAVID gene name, including the gene symbol, a link to find related genes. A downloadable link for the report file is provided as well.
+
+* Functional Annotation Summary: will provide annotation type-specific annotation for the input gene list including gene counts, percentages and organizes the annotation types into categories. Clustering, chart, or table are selectable for the users to have more specific view and annotations.
+
+* Gene Functional Classification: will provide a biological network view of the input list, which is downloadable as well.
 
 **6. What identifiers are associated with these annotations?**
 
-* DAVID Gene ID: represent the unique gene cluster belonging to one single gene entry.
+* It depends on user input. A *Select Identifier* section exists for users to choose the type of identifiers of their input gene list, including Ensembl gene ID, gene bank accession, RefSeq RNA, etc.
 
 ## Reference
 1. Huang DW, Sherman BT, Lempicki RA. Systematic and integrative analysis of large gene lists using DAVID Bioinformatics Resources. Nature Protoc. 2009;4(1):44-57.  [PubMed](https://pubmed.ncbi.nlm.nih.gov/19131956/)
