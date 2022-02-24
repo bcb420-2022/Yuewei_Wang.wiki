@@ -6,4 +6,12 @@ Welcome to the Yuewei_Wang wiki!
 
 2. [Docker Set up](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Docker-Set-up)
 
-3. [Assignment 1](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Assignment-1)
+3. [Basic Course Prep](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Basic-Course-Prep)
+
+4. [R basics](https://github.com/bcb420-2022/Yuewei_Wang/wiki/R-basics)
+
+5. [Bioinformatics basics](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Bioinformatics-basics)
+
+6. [Assignment 1](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Assignment-1)
+
+7. [Homework-Journal Entry1](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry-1---Annotation-sources)
