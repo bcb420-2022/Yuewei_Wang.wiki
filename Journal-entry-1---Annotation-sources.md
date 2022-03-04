@@ -7,7 +7,7 @@ To find an annotation data set for human genes and finish homework assignment 1.
 Time estimated: 2h; taken  2h; date started: 2022-02-23; date completed: 2022-02-23
 </div>
 
-## Progress
+## Results
 
 **1. What sort of data is it? What sort of information does it offer us?**
 
