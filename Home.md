@@ -17,3 +17,5 @@ Welcome to the Yuewei_Wang wiki!
 7. [Homework-Journal Entry1](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry-1---Annotation-sources)
 
 8. [Homework-Journal Entry2](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry-2-G:Profiler)
+
+9. [Assignment 2](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Assignment-2)
