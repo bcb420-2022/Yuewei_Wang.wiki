@@ -23,7 +23,7 @@ Time estimated:72 h; taken 72 h; date started: 2022-03-09; date completed: 2022-
 
 ***
 
-### 2. Load Data and Perform Differential Gene Expression:
+#### 2. Load Data and Perform Differential Gene Expression:
 
 * Load the additional packages for assignment 2: [ComplexHeatmap](https://jokergoo.github.io/ComplexHeatmap-reference/book/)
 * Constructed sample type table for generating different models. There were two columns in the sample table: cell type (control or testing) and sample type (from which patient).
@@ -37,7 +37,7 @@ Time estimated:72 h; taken 72 h; date started: 2022-03-09; date completed: 2022-
 
 ***
 
-### 3. Thresholded over-representation analysis:
+#### 3. Thresholded over-representation analysis:
 
 * Used **edgeR** generated thresholded results to perform the later tasks. The threshold used was **0.05**. The reason was explained in the result section.
 
@@ -54,14 +54,14 @@ Time estimated:72 h; taken 72 h; date started: 2022-03-09; date completed: 2022-
 
 ***
 
-### 4. Overall Interpretation:
+#### 4. Overall Interpretation:
 
 * Extracted the DEGs list from the original study and compared the genes with my results.
 * Explored more papers to support the query results.
 
 ***
 
-### Results:
+## Results:
 
 * [Assignment 2 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A2.Rmd)
 
