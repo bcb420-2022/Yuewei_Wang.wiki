@@ -56,7 +56,7 @@ Time estimated:72 h; taken 120 h; date started: 2022-02-07; date completed: 2022
 
 ***
 
-### 2. Clean the data and map to HUGO symbols:
+#### 2. Clean the data and map to HUGO symbols:
 
 * Duplicate row identifiers: no duplicates
 * Filter low count: n = 3 for CPM as recommendation in `edgeR` protocol, similar as lecture notes. Filtered out 12825 rows.
@@ -67,7 +67,7 @@ Time estimated:72 h; taken 120 h; date started: 2022-02-07; date completed: 2022
 
 ***
 
-### 3. Apply Normalization:
+#### 3. Apply Normalization:
 
 * Pre-normalization:
 
@@ -84,7 +84,7 @@ Time estimated:72 h; taken 120 h; date started: 2022-02-07; date completed: 2022
 
 ***
 
-### Results:
+## Results:
 
 * [Assignment 1 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A1.Rmd)
 
