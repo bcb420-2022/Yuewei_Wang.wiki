@@ -5,7 +5,7 @@ To select an expression dataset interested and finish assignment 1 for cleaning 
 
 
 <div class="time-estimate">
-Time estimated:72 h; taken  h; date started: 2022-02-07; date completed: 2022-
+Time estimated:72 h; taken 120 h; date started: 2022-02-07; date completed: 2022-02-14
 </div>
 
 ## Progress
