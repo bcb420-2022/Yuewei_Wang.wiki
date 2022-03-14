@@ -63,9 +63,9 @@ Time estimated:72 h; taken 72 h; date started: 2022-03-09; date completed: 2022-
 
 ## Results:
 
-* [Assignment 2 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A2.Rmd)
+* [Assignment 2 Rmd link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A2_YueweiWang.Rmd)
 
-* [Assignment 2 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A2.html)
+* [Assignment 2 html link](https://github.com/bcb420-2022/Yuewei_Wang/blob/main/A2_YueweiWang.html)
 
 ## Conclusion and outlook
 
