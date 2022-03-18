@@ -30,7 +30,7 @@ Time estimated: 2h; taken: 1.5hr ; date started: 2022-03-17; date completed: 202
 * maximum geneset size of 200: for having more specific meaningful pathways instead of involving unnecessary pathways in the analysis.
 * minimum geneset size of 15 (also the default value): for avoiding the extremely small values.
 * gene set permutation: since the dataset is ranked list instead of the phenotype list.
-* no collapse: avoid running error. Also, it is recommended parameter setting for the ranked gene list with unique human gene symbols already in the specification ([GSEAPreranked Pag](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html)). 
+* no collapse: avoid running error. Also, it is recommended parameter setting for the ranked gene list with unique human gene symbols already in the specification ([GSEAPreranked Page](https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html)). 
 
 
 **2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype?** 
