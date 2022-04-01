@@ -32,7 +32,7 @@ Time estimated:72 h; taken  h; date started: 2022-03-31; date completed: 2022-
 #### 2. Non-thresholded Gene set Enrichment Analysis:
 
 * Load the additional packages for assignment 3: [RCurl](https://cran.r-project.org/web/packages/RCurl/index.html)
-* GSEA 4.2.3 software was the platform used. The procedure is similar as [journal entry 3](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry3-GSEA). The parameters are same ([Human_GOBP_AllPathways_no_GO_iea_March_01_2022_symbol.gmt](http://download.baderlab.org/EM_Genesets/) as database,max=**200**, min=**15**, collapse=**non_collapse**). 
+* GSEA 4.2.3 software was the platform used. The procedure is similar as [journal entry 3](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry3-GSEA). The parameters are same but used more latest release database ([Human_GOBP_AllPathways_no_GO_iea_March_01_2022_symbol.gmt](http://download.baderlab.org/EM_Genesets/) as database,max=**200**, min=**15**, collapse=**non_collapse**). 
 
 * I realized the scale of geneset size was not the same as in the task of assignment 2. So, the g:profiler query was performed again with the regulation of term size from 200 to 15, which could provide a more straightforward comparison between the threshold analysis and non-threshold analysis.
 * 
