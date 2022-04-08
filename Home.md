@@ -21,3 +21,5 @@ Welcome to the Yuewei_Wang wiki!
 9. [Assignment 2](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Assignment-2)
 
 10. [Homework-Journal Entry3](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Journal-entry3-GSEA)
+
+11. [Assignment 3](https://github.com/bcb420-2022/Yuewei_Wang/wiki/Assignment-3)
